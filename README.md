@@ -1,3 +1,6 @@
+> **Archived.** This is the code for Posts 1 and 2 of [a series on diffusion models for Sudoku](https://harrydavidbrown.com), kept as it was when they were written.
+> The project continues in [sudoku-diffusive-uniform](https://github.com/harry-david-brown/sudoku-diffusive-uniform), which has the later models, the results by difficulty band and a guide to the whole series.
+
 # Sudoku Autoregressive Transformer
 
 Part of a project comparing autoregressive and diffusion-based approaches to constraint satisfaction problems.
